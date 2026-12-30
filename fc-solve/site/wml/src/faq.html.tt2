@@ -1261,7 +1261,11 @@ talking about either one.
 <p>
 Otherwise, Black Hole Solitaire Solver was written, after fc-solve, to solve
 some variants of <a href="#what_is_solitaire">card solitaire</a> whose rules
-enabled it to use less <a href="https://en.wikipedia.org/wiki/Random-access_memory">memory</a> than a straightforward adaptation of fc-solve's architecture.  Freecell Solver can hypothetically be modified to support solving them, but a non-exhaustive change, will be more wasteful.
+enabled it to use less <a
+href="https://en.wikipedia.org/wiki/Random-access_memory">memory</a> than a
+straightforward adaptation of fc-solve's architecture. Freecell Solver can
+hypothetically be modified to support solving them, but a non-exhaustive change
+will be more wasteful.
 </p>
 
 [% END %]
